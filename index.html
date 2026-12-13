@@ -21,6 +21,7 @@ input,select,textarea{transition:border-color .18s,box-shadow .18s,background .1
 <script>
 'use strict';
 const $=s=>document.querySelector(s), app=$('#app'), modal=$('#modal'), h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'''}[c])), xml=s=>h(String(s??'').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'')).replace(/'/g,''');
+
 const LOGO='assets/images/maktab-logosi.jpg';
 const newId=()=>crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('');
 const code=()=> 'GD-'+Array.from(crypto.getRandomValues(new Uint8Array(7)),n=>n.toString(16).padStart(2,'0')).join('').toUpperCase();
